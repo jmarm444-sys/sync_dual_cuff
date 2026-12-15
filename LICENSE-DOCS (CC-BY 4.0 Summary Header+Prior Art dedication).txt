@@ -1,0 +1,11 @@
+LICENSE-DOCS (CC-BY 4.0 Summary Header + Prior-Art Dedication)
+Plaintext
+Creative Commons Attribution 4.0 International (CC BY 4.0) & Prior-Art Dedication
+
+This work (text, schematics, mathematical formulations, and figures) is licensed
+under the Creative Commons Attribution 4.0 International License. To view a copy
+of this license, visit https://creativecommons.org/licenses/by/4.0/.
+
+Furthermore, the authors explicitly dedicate the technical disclosures contained
+herein to the public domain as defensive prior art, waiving any right to seek
+exclusive patent protection over the disclosed architectures and methods
